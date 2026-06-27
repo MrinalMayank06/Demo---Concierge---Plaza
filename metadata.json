@@ -1,0 +1,6 @@
+{
+  "name": "Icon Plaza Mall",
+  "description": "An ultra-premium website and interactive smart concierge for Icon Plaza Mall in Muzaffarpur, Bihar, crafted with an elegant luxury dark theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
